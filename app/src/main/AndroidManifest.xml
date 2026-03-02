@@ -1,0 +1,55 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <data android:scheme="upi" />
+        </intent>
+    </queries>
+
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/coffee1"
+        android:roundIcon="@drawable/coffee1"
+        android:label="Coffee Shop"
+        android:theme="@style/Theme.AppCompat.Light.NoActionBar">
+        <activity android:name="com.all.MainActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+            <!-- QR Code Deep Link (GitHub Pages) -->
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="https"
+                    android:host="rohansutar1.github.io"
+                    android:pathPrefix="/coffee" />
+            </intent-filter>
+        </activity>
+        <activity android:name="com.all.ChoiceActivity" android:exported="false" />
+        <activity
+            android:name="com.all.CategoryActivity"
+            android:exported="false"
+            android:parentActivityName="com.all.ChoiceActivity" />
+        <activity
+            android:name="com.all.adapter.ChefAdminActivity"
+            android:exported="false"
+            android:parentActivityName="com.all.ChoiceActivity" />
+        <activity
+            android:name="com.all.adapter.CustomerOrderActivity"
+            android:exported="false"
+            android:parentActivityName="com.all.CategoryActivity" />
+        <activity
+            android:name="com.all.PaymentActivity"
+            android:exported="false"
+            android:parentActivityName="com.all.adapter.CustomerOrderActivity" />
+        <activity
+            android:name="com.all.OrderHistoryActivity"
+            android:exported="false"
+            android:parentActivityName="com.all.adapter.CustomerOrderActivity" />
+    </application>
+
+</manifest>
