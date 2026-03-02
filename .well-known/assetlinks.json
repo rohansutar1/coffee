@@ -3,6 +3,6 @@
   "target": {
     "namespace": "android_app",
     "package_name": "com.all",
-    "sha256_cert_fingerprints": ["REPLACE_THIS_WITH_YOUR_SHA256_FINGERPRINT"]
+    "sha256_cert_fingerprints": ["A5:DF:2D:4C:EA:D7:BF:D4:7F:09:29:6E:37:10:01:19:36:BA:C4:DA:7D:D2:FF:CB:19:F9:64:EC:C2:17:06:32"]
   }
 }]
